@@ -1,0 +1,16 @@
+{
+  "name": "他の親と比較しない",
+  "short_name": "他親比較",
+  "description": "SNSと現実",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf6ef",
+  "theme_color": "#c87a3a",
+  "orientation": "portrait",
+  "lang": "ja",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
